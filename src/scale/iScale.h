@@ -17,12 +17,18 @@ public:
     struct ActorLoadHook;
     struct ActorSaveHook;
     struct ActorInitComponentHook;
-    struct TickBoundingBoxHook;
-    struct MobJumpHook;
-    struct TickAirGravityHook;
+    struct TickBoundingBoxHook1;
+    struct TickBoundingBoxHook2;
+    // struct MobJumpHook;
+    // struct TickAirGravityHook;
 
-    using Hooks = ll::memory::
-        HookRegistrar<TickCameraOffsetHook, ActorLoadHook, ActorSaveHook, ActorInitComponentHook, TickBoundingBoxHook>;
+    using Hooks = ll::memory::HookRegistrar<
+        TickCameraOffsetHook,
+        ActorLoadHook,
+        ActorSaveHook,
+        ActorInitComponentHook,
+        TickBoundingBoxHook1,
+        TickBoundingBoxHook2>;
 
 public:
     static iScale& getInstance();

@@ -1,0 +1,33 @@
+format = 4
+id = "github.com/MiracleForest/iScale"
+version = "1.4.0"
+
+[info]
+name = "iScale"
+description = "A LeviLamina mod for scaling player size."
+tags = []
+logo = "https://github.com/MiracleForest/iScale/blob/main/icon.gif?raw=true"
+
+[[variants.""]]
+side = "client"
+platform = "win-x64"
+
+[variants."".deps]
+"github.com/LiteLDev/LeviLamina" = "26.60.*"
+
+[[variants."".assets]]
+type = "zip"
+urls = ["https://{{id}}/releases/download/v{{version}}/iScale-client-windows-x64.zip"]
+place = [{ src = "iScale/", dest = "mods/iScale/" }]
+
+[[variants.""]]
+side = "server"
+platform = "win-x64"
+
+[variants."".deps]
+"github.com/LiteLDev/LeviLamina" = "26.60.*"
+
+[[variants."".assets]]
+type = "zip"
+urls = ["https://{{id}}/releases/download/v{{version}}/iScale-server-windows-x64.zip"]
+place = [{ src = "iScale/", dest = "mods/iScale/" }]

@@ -3,6 +3,7 @@ add_rules("plugin.vsxmake.autoupdate")
 add_rules("plugin.compile_commands.autoupdate")
 
 add_repositories("levimc-repo https://github.com/LiteLDev/xmake-repo.git")
+add_repositories("miracleforest-repo https://github.com/MiracleForest/xmake-repo.git")
 
 option("target_type")
     set_default("server")
@@ -10,7 +11,7 @@ option("target_type")
     set_values("server", "client")
 option_end()
 
-add_requires("levilamina 26.51.*", { configs = { target_type = get_config("target_type") } })
+add_requires("levilamina 26.60.*", { configs = { target_type = get_config("target_type") } })
 
 if not has_config("vs_runtime") then
     set_runtimes("MD")
