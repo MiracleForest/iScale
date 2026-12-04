@@ -5,7 +5,7 @@ version = "1.4.0"
 [info]
 name = "iScale"
 description = "A LeviLamina mod for scaling player size."
-tags = []
+tags = ["game-mechanics"]
 logo = "https://github.com/MiracleForest/iScale/blob/main/icon.gif?raw=true"
 
 [[variants.""]]
